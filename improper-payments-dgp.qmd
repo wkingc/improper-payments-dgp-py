@@ -22,9 +22,6 @@ format:
 number-sections: false
 appendix-style: plain
 engine: jupyter
-knitr:
-    opts_knit:
-        root.dir: "./"
 ---
 
 # Statistical Methods
