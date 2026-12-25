@@ -48,8 +48,9 @@ We can accomplish this in Python using the **`improper_payments_dgp`** python pa
 - **`b`**: Bounds of the uniform distribution ($0 \le b \le 1$) for the percentage of each payment that is improper.
 - **`p_improper`**: Probability that a given payment is improper.
 - **`size`**: The number of payments to generate.
-- **`random_state`**: The seed for random number generation to create reproducible results.
+- **`random_state`**: The seed or NumPy random number generator used for the simulation.
   - Set to an integer for consistent results.
+  - Pass a `numpy.random.Generator` to continue the same random sequence across calls.
   - Set to `None` if reproducibility is not required.
 
 ```{python}
